@@ -5,7 +5,7 @@ lang: es
 
 # Política de privacidad de Peak
 
-En vigor desde el 16 de noviembre de 2026. [Read in English](privacy-policy.md)
+En vigor desde el 28 de noviembre de 2026. [Read in English](privacy-policy.md)
 
 Peak es una app de fitness para planificar y registrar tus entrenamientos de gimnasio, y para ver la actividad, el
 sueño y las medidas corporales que ya hay en tu teléfono. No tiene cuentas, ni analíticas, ni anuncios, y no usa
@@ -31,7 +31,7 @@ en cualquier momento desde los ajustes de Health Connect. Peak nunca escribe en 
 
 | Datos que lee Peak | Para qué |
 |---|---|
-| Sesiones de ejercicio, con distancia, frecuencia cardiaca, calorías quemadas, pasos, desnivel positivo y VO2 máx. | La pestaña Activity y el detalle de cada sesión; relacionar una sesión de gimnasio que registró tu reloj con el entrenamiento que registraste en Peak |
+| Sesiones de ejercicio, con distancia, frecuencia cardiaca, calorías quemadas, pasos, desnivel positivo y VO2 máx. | La pestaña Activity y el detalle de cada sesión; relacionar una sesión de gimnasio que registró tu reloj con el entrenamiento que registraste en Peak, para mostrar su frecuencia cardiaca y sus calorías con ese entrenamiento y en un informe de entrenamiento que compartas |
 | Rutas de ejercicio | El mapa de una carrera o una salida en bici, que solo se muestra al abrir esa sesión y solo con tu consentimiento para ella |
 | Pasos, calorías quemadas y pisos subidos | La actividad de hoy y tu media diaria |
 | Sueño, frecuencia cardiaca en reposo, variabilidad de la frecuencia cardiaca y frecuencia respiratoria | La lista Sleep y el detalle de cada noche |
@@ -39,8 +39,9 @@ en cualquier momento desde los ajustes de Health Connect. Peak nunca escribe en 
 | Datos anteriores a la instalación de Peak (datos pasados) | Mostrar todo tu historial y no solo los últimos 30 días |
 
 Peak lee estos datos cuando una pantalla los necesita y te los muestra, en tu teléfono. Aparte de las cifras de
-arriba, no guarda ninguna copia. Peak no vende, no comparte ni transfiere los datos de Health Connect a nadie, y no
-los usa para publicidad. Nadie, ni siquiera el desarrollador, puede verlos.
+arriba, no guarda ninguna copia. Peak no vende los datos de Health Connect, no los usa para publicidad y no los
+comparte ni los transfiere a nadie, salvo en un informe de entrenamiento que decidas compartir tú (ver más abajo).
+Nadie, ni siquiera el desarrollador, puede verlos.
 
 El uso que hace Peak de la información recibida de Health Connect cumplirá la política de permisos de Health Connect,
 incluidos los requisitos de uso limitado.
@@ -64,6 +65,15 @@ actualiza tus apps.
 
 Tras algunos entrenamientos, Peak puede pedir a Google Play que muestre su tarjeta para valorar Peak. Google Play
 decide si aparece, y lo que valores o escribas en ella va a Google Play, no a Peak ni a su desarrollador.
+
+### Compartir un informe de entrenamiento
+
+Desde el historial puedes compartir el informe de entrenamiento de una semana: un texto con los entrenamientos de esa
+semana, serie a serie. Si Peak puede leer Health Connect y tu reloj registró un entrenamiento, el informe incluye la
+frecuencia cardiaca media y las calorías quemadas de ese entrenamiento, de Health Connect. Peak lo crea en tu teléfono
+y se lo pasa a la app que elijas en el menú para compartir de Android (una app de mensajería o el correo, por
+ejemplo). Solo sale de tu teléfono cuando lo compartes, y solo hacia esa app; lo que pase con él allí depende de ti y
+de esa app. Peak no guarda ninguna copia.
 
 ### Cambiar de teléfono
 
