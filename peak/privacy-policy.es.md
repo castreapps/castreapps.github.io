@@ -5,7 +5,7 @@ lang: es
 
 # Política de privacidad de Peak
 
-En vigor desde el 28 de noviembre de 2026. [Read in English](privacy-policy.md)
+En vigor desde el 3 de diciembre de 2026. [Read in English](privacy-policy.md)
 
 Peak es una app de fitness para planificar y registrar tus entrenamientos de gimnasio, y para ver la actividad, el
 sueño y las medidas corporales que ya hay en tu teléfono. No tiene cuentas, ni analíticas, ni anuncios, y no usa
@@ -14,8 +14,9 @@ lee de Health Connect y los pocos casos en que algo sale del teléfono.
 
 ## Qué guarda Peak en tu teléfono
 
-- **Tu entrenamiento**: los ejercicios que creas (con su equipamiento y sus músculos), tus rutinas y cada
-  entrenamiento que registras, con sus series, pesos, repeticiones y tiempos.
+- **Tu entrenamiento**: los ejercicios que creas (con su equipamiento, sus músculos, sus notas y sus claves de
+  técnica, incluidas las imágenes o animaciones que adjuntes a una clave: Peak guarda su propia copia de cada una),
+  tus rutinas y cada entrenamiento que registras, con sus series, pesos, repeticiones y tiempos.
 - **Cifras calculadas a partir de Health Connect**: para que las listas se abran rápido, Peak guarda la distancia, la
   frecuencia cardiaca media y las calorías de cada sesión de actividad, y la frecuencia cardiaca media de cada noche
   de sueño. No guarda nada más de lo que lee de Health Connect.

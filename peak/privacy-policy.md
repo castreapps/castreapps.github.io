@@ -5,7 +5,7 @@ lang: en
 
 # Peak privacy policy
 
-Effective 28 November 2026. [Leer en español](privacy-policy.es.md)
+Effective 3 December 2026. [Leer en español](privacy-policy.es.md)
 
 Peak is a fitness app for planning and logging your gym workouts, and for seeing the activity, sleep and body
 measurements already on your phone. It has no account, no analytics and no ads, and it doesn't use the internet: the
@@ -14,8 +14,9 @@ Connect, and the few cases where something leaves the phone.
 
 ## What Peak keeps on your phone
 
-- **Your training**: the exercises you create (with their equipment and muscles), your routines, and every workout
-  you log, with its sets, weights, reps and times.
+- **Your training**: the exercises you create (with their equipment, muscles, notes and form cues, including any
+  pictures or animations you attach to a cue: Peak keeps its own copy of each), your routines, and every workout you
+  log, with its sets, weights, reps and times.
 - **Figures worked out from Health Connect**: so that lists open quickly, Peak stores the distance, average heart
   rate and calories of each activity session, and the average heart rate of each night's sleep. Nothing else read
   from Health Connect is stored.
