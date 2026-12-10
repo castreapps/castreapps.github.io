@@ -5,7 +5,7 @@ lang: es
 
 # Política de privacidad de Peak
 
-En vigor desde el 3 de diciembre de 2026. [Read in English](privacy-policy.md)
+En vigor desde el 10 de diciembre de 2026. [Read in English](privacy-policy.md)
 
 Peak es una app de fitness para planificar y registrar tus entrenamientos de gimnasio, y para ver la actividad, el
 sueño y las medidas corporales que ya hay en tu teléfono. No tiene cuentas, ni analíticas, ni anuncios, y no usa
@@ -14,8 +14,8 @@ lee de Health Connect y los pocos casos en que algo sale del teléfono.
 
 ## Qué guarda Peak en tu teléfono
 
-- **Tu entrenamiento**: los ejercicios que creas (con su equipamiento, sus músculos, sus notas y sus claves de
-  técnica, incluidas las imágenes o animaciones que adjuntes a una clave: Peak guarda su propia copia de cada una),
+- **Tu entrenamiento**: los ejercicios que creas (con su equipamiento, sus músculos, sus notas y sus consejos de
+  técnica, incluidas las imágenes o animaciones que adjuntes a un consejo: Peak guarda su propia copia de cada una),
   tus rutinas y cada entrenamiento que registras, con sus series, pesos, repeticiones y tiempos.
 - **Cifras calculadas a partir de Health Connect**: para que las listas se abran rápido, Peak guarda la distancia, la
   frecuencia cardiaca media y las calorías de cada sesión de actividad, y la frecuencia cardiaca media de cada noche
@@ -23,6 +23,8 @@ lee de Health Connect y los pocos casos en que algo sale del teléfono.
 - **Tus ajustes**: preferencias como el periodo que muestra el gráfico de Body.
 
 Al desinstalar Peak, o al borrar su almacenamiento en los ajustes de Android, se borra todo esto.
+
+Todo se guarda en el almacenamiento privado de Peak en el teléfono, que Android no deja leer a otras apps.
 
 ## Health Connect
 
@@ -53,7 +55,8 @@ incluidos los requisitos de uso limitado.
 
 Si usas la app de Peak para Wear OS, el teléfono envía al reloj tus rutinas y el entrenamiento en curso, y el reloj
 devuelve las series que registras y los cambios que haces. Viajan directamente entre los dos dispositivos a través
-de la conexión de Wear OS de los servicios de Google Play, solo mientras el reloj está cerca. El reloj muestra estos
+de la conexión de Wear OS de los servicios de Google Play, que va cifrada y solo está abierta a Peak, y solo mientras
+el reloj está cerca. El reloj muestra estos
 datos mientras entrenas y no guarda ninguno.
 
 ### Comprobar actualizaciones

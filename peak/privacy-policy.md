@@ -5,7 +5,7 @@ lang: en
 
 # Peak privacy policy
 
-Effective 3 December 2026. [Leer en español](privacy-policy.es.md)
+Effective 10 December 2026. [Leer en español](privacy-policy.es.md)
 
 Peak is a fitness app for planning and logging your gym workouts, and for seeing the activity, sleep and body
 measurements already on your phone. It has no account, no analytics and no ads, and it doesn't use the internet: the
@@ -23,6 +23,8 @@ Connect, and the few cases where something leaves the phone.
 - **Your settings**: preferences such as the range shown on the Body chart.
 
 Uninstalling Peak, or clearing its storage in Android's settings, deletes all of this.
+
+All of it is kept in Peak's private storage on the phone, which Android doesn't let other apps read.
 
 ## Health Connect
 
@@ -53,8 +55,8 @@ including the Limited Use requirements.
 
 If you use Peak's Wear OS app, the phone sends your routines and the workout in progress to the watch, and the watch
 sends back the sets you log and the changes you make. They travel directly between the two devices through Google
-Play services' Wear OS connection, only while the watch is nearby. The watch shows this data while you train and
-keeps none of it.
+Play services' Wear OS connection, which is encrypted and open only to Peak, and only while the watch is nearby. The
+watch shows this data while you train and keeps none of it.
 
 ### Update checks
 
