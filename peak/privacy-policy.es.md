@@ -5,18 +5,21 @@ lang: es
 
 # Política de privacidad de Peak
 
-En vigor desde el 10 de diciembre de 2026. [Read in English](privacy-policy.md)
+En vigor desde el 23 de diciembre de 2026. [Read in English](privacy-policy.md)
 
 Peak es una app de fitness para planificar y registrar tus entrenamientos de gimnasio, y para ver la actividad, el
 sueño y las medidas corporales que ya hay en tu teléfono. No tiene cuentas, ni analíticas, ni anuncios, y no usa
 internet: el desarrollador no recibe ninguno de tus datos. Esta página describe qué guarda Peak en el teléfono, qué
-lee de Health Connect y los pocos casos en que algo sale del teléfono.
+lee de Health Connect, qué registra su app para el reloj y los pocos casos en que algo sale del teléfono.
 
 ## Qué guarda Peak en tu teléfono
 
 - **Tu entrenamiento**: los ejercicios que creas (con su equipamiento, sus músculos, sus notas y sus consejos de
   técnica, incluidas las imágenes o animaciones que adjuntes a un consejo: Peak guarda su propia copia de cada una),
   tus rutinas y cada entrenamiento que registras, con sus series, pesos, repeticiones y tiempos.
+- **La frecuencia cardiaca y las calorías durante tus entrenamientos**, si usas Peak en un reloj con Wear OS y lo
+  permites en él: consulta "Qué registra el reloj" más abajo. Se guardan con el entrenamiento al que pertenecen, y al
+  borrar el entrenamiento se borran.
 - **Cifras calculadas a partir de Health Connect**: para que las listas se abran rápido, Peak guarda la distancia, la
   frecuencia cardiaca media y las calorías de cada sesión de actividad, y la frecuencia cardiaca media de cada noche
   de sueño. No guarda nada más de lo que lee de Health Connect.
@@ -49,15 +52,34 @@ Nadie, ni siquiera el desarrollador, puede verlos.
 El uso que hace Peak de la información recibida de Health Connect cumplirá la política de permisos de Health Connect,
 incluidos los requisitos de uso limitado.
 
+## Qué registra el reloj
+
+Si usas la app de Peak para Wear OS, puede registrar tu frecuencia cardiaca y las calorías que quemas durante un
+entrenamiento, con los sensores del propio reloj. Antes te pide permiso: uno para la frecuencia cardiaca y otro para la
+actividad física, que hace falta para las calorías. Funciona también sin ellos. Empieza con un entrenamiento que
+empiezas en Peak, sigue con la app cerrada o la pantalla del reloj apagada, y para cuando el reloj sabe por tu teléfono
+que el entrenamiento ha terminado. Si en ese momento el reloj está fuera del alcance del teléfono, sigue hasta que
+vuelvan a estar juntos, o hasta que pasen 2 horas desde la última vez que el reloj supo del teléfono. El teléfono no
+guarda la frecuencia cardiaca ni las calorías posteriores al final del entrenamiento. Puedes retirar los permisos en
+cualquier momento en los ajustes del reloj.
+
+El reloj envía las lecturas directamente a Peak en tu teléfono, que las muestra con ese entrenamiento e incluye su
+frecuencia cardiaca media y sus calorías en un informe de entrenamiento que compartas. El reloj las guarda solo hasta
+que el teléfono confirma que las tiene. Las que sigan sin confirmar tras 7 días se borran la próxima vez que Peak se
+ejecute en el reloj. Peak no las usa para nada más: no las vende, no las usa para publicidad ni las envía a nadie, y el
+desarrollador nunca las ve.
+
 ## Cuándo sale algo de tu teléfono
 
 ### Tu reloj
 
 Si usas la app de Peak para Wear OS, el teléfono envía al reloj tus rutinas y el entrenamiento en curso, y el reloj
-devuelve las series que registras y los cambios que haces. Viajan directamente entre los dos dispositivos a través
-de la conexión de Wear OS de los servicios de Google Play, que va cifrada y solo está abierta a Peak, y solo mientras
-el reloj está cerca. El reloj muestra estos
-datos mientras entrenas y no guarda ninguno.
+devuelve las series que registras, los cambios que haces y la frecuencia cardiaca y las calorías que registra. Viajan
+directamente entre los dos dispositivos a través de la conexión de Wear OS de los servicios de Google Play, que va
+cifrada y solo está abierta a Peak, y solo mientras el reloj está cerca. El reloj muestra estos datos mientras entrenas.
+Guarda dos cosas: el entrenamiento en curso, con su nombre, su ejercicio y su serie actuales para su notificación y las
+calorías hasta el momento, hasta que sabe que el entrenamiento ha terminado; y las lecturas que el teléfono aún no ha
+recibido (consulta "Qué registra el reloj").
 
 ### Comprobar actualizaciones
 
@@ -73,11 +95,11 @@ decide si aparece, y lo que valores o escribas en ella va a Google Play, no a Pe
 ### Compartir un informe de entrenamiento
 
 Desde el historial puedes compartir el informe de entrenamiento de una semana: un texto con los entrenamientos de esa
-semana, serie a serie. Si Peak puede leer Health Connect y tu reloj registró un entrenamiento, el informe incluye la
-frecuencia cardiaca media y las calorías quemadas de ese entrenamiento, de Health Connect. Peak lo crea en tu teléfono
-y se lo pasa a la app que elijas en el menú para compartir de Android (una app de mensajería o el correo, por
-ejemplo). Solo sale de tu teléfono cuando lo compartes, y solo hacia esa app; lo que pase con él allí depende de ti y
-de esa app. Peak no guarda ninguna copia.
+semana, serie a serie. Si tu reloj registró un entrenamiento, el informe incluye la frecuencia cardiaca media y las
+calorías quemadas de ese entrenamiento: las que registró la app de Peak para el reloj o, si no las hay, las de Health
+Connect, si Peak puede leerlo. Peak lo crea en tu teléfono y se lo pasa a la app que elijas en el menú para compartir de
+Android (una app de mensajería o el correo, por ejemplo). Solo sale de tu teléfono cuando lo compartes, y solo hacia esa
+app; lo que pase con él allí depende de ti y de esa app. Peak no guarda ninguna copia.
 
 ### Cambiar de teléfono
 
